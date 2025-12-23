@@ -1,0 +1,28 @@
+# depslib dependency file v1.0
+1762181464 source:d:\cse225\handgesturegame\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	"cs50.h"
+
+1762153047 d:\cse225\handgesturegame\cs50.h
+	<float.h>
+	<limits.h>
+	<stdarg.h>
+	<stdbool.h>
+	<stddef.h>
+
+1762153043 source:d:\cse225\handgesturegame\cs50.c
+	<ctype.h>
+	<errno.h>
+	<float.h>
+	<limits.h>
+	<math.h>
+	<stdarg.h>
+	<stdint.h>
+	<stdbool.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"cs50.h"
+
